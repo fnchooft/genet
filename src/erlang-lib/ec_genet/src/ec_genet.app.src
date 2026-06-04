@@ -8,5 +8,9 @@
   {mod, {ec_genet, []}},
   {registered, [ec_genet_owner, ec_genet_server, ec_genet_logger, ec_genet_logconf]},
   {applications, [stdlib, kernel]},
-  {env, [{ncs_restart_type,permanent}]}
+  {env, [
+    {confd_start_phase, phase2},
+    {confd_restart_type, permanent}
+  ]}
+
  ]}.
